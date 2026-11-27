@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "ilk oyunum./1.0.0": {
+        "runtime": {
+          "ilk oyunum..dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "ilk oyunum./1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

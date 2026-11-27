@@ -1,0 +1,25 @@
+C:\Users\fet72\OneDrive\Desktop\oyunlarım\C#\ilk oyunum\ilk oyunum\bin\Debug\net10.0-windows\ilk oyunum..exe
+C:\Users\fet72\OneDrive\Desktop\oyunlarım\C#\ilk oyunum\ilk oyunum\bin\Debug\net10.0-windows\ilk oyunum..deps.json
+C:\Users\fet72\OneDrive\Desktop\oyunlarım\C#\ilk oyunum\ilk oyunum\bin\Debug\net10.0-windows\ilk oyunum..runtimeconfig.json
+C:\Users\fet72\OneDrive\Desktop\oyunlarım\C#\ilk oyunum\ilk oyunum\bin\Debug\net10.0-windows\ilk oyunum..runtimeconfig.dev.json
+C:\Users\fet72\OneDrive\Desktop\oyunlarım\C#\ilk oyunum\ilk oyunum\bin\Debug\net10.0-windows\ilk oyunum..dll
+C:\Users\fet72\OneDrive\Desktop\oyunlarım\C#\ilk oyunum\ilk oyunum\bin\Debug\net10.0-windows\ilk oyunum..pdb
+C:\Users\fet72\OneDrive\Desktop\oyunlarım\C#\ilk oyunum\ilk oyunum\obj\Debug\net10.0-windows\ilk_oyunum_.Form1.resources
+C:\Users\fet72\OneDrive\Desktop\oyunlarım\C#\ilk oyunum\ilk oyunum\obj\Debug\net10.0-windows\ilk oyunum..csproj.GenerateResource.cache
+C:\Users\fet72\OneDrive\Desktop\oyunlarım\C#\ilk oyunum\ilk oyunum\obj\Debug\net10.0-windows\ilk oyunum..GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\fet72\OneDrive\Desktop\oyunlarım\C#\ilk oyunum\ilk oyunum\obj\Debug\net10.0-windows\ilk oyunum..AssemblyInfoInputs.cache
+C:\Users\fet72\OneDrive\Desktop\oyunlarım\C#\ilk oyunum\ilk oyunum\obj\Debug\net10.0-windows\ilk oyunum..AssemblyInfo.cs
+C:\Users\fet72\OneDrive\Desktop\oyunlarım\C#\ilk oyunum\ilk oyunum\obj\Debug\net10.0-windows\ilk oyunum..csproj.CoreCompileInputs.cache
+C:\Users\fet72\OneDrive\Desktop\oyunlarım\C#\ilk oyunum\ilk oyunum\obj\Debug\net10.0-windows\ilk oyunum..dll
+C:\Users\fet72\OneDrive\Desktop\oyunlarım\C#\ilk oyunum\ilk oyunum\obj\Debug\net10.0-windows\refint\ilk oyunum..dll
+C:\Users\fet72\OneDrive\Desktop\oyunlarım\C#\ilk oyunum\ilk oyunum\obj\Debug\net10.0-windows\ilk oyunum..pdb
+C:\Users\fet72\OneDrive\Desktop\oyunlarım\C#\ilk oyunum\ilk oyunum\obj\Debug\net10.0-windows\ilk oyunum..genruntimeconfig.cache
+C:\Users\fet72\OneDrive\Desktop\oyunlarım\C#\ilk oyunum\ilk oyunum\obj\Debug\net10.0-windows\ref\ilk oyunum..dll
+C:\Users\fet72\OneDrive\Desktop\oyunlarım\C#\ilk oyunum\ilk oyunum\obj\Debug\net10.0-windows\ilk oyun.AA961EE0.Up2Date
+C:\Users\fet72\OneDrive\Desktop\oyunlarım\C#\ilk oyunum\ilk oyunum\obj\Debug\net10.0-windows\ilk_oyunum_.Form2.resources
+C:\Users\fet72\OneDrive\Desktop\oyunlarım\C#\ilk oyunum\ilk oyunum\obj\Debug\net10.0-windows\ilk_oyunum_.Form3.resources
+C:\Users\fet72\OneDrive\Desktop\oyunlarım\C#\ilk oyunum\ilk oyunum\obj\Debug\net10.0-windows\ilk_oyunum_.Form4.resources
+C:\Users\fet72\OneDrive\Desktop\oyunlarım\C#\ilk oyunum\ilk oyunum\obj\Debug\net10.0-windows\ilk_oyunum_.Form5.resources
+C:\Users\fet72\OneDrive\Desktop\oyunlarım\C#\ilk oyunum\ilk oyunum\obj\Debug\net10.0-windows\ilk_oyunum_.Form6.resources
+C:\Users\fet72\OneDrive\Desktop\oyunlarım\C#\ilk oyunum\ilk oyunum\obj\Debug\net10.0-windows\ilk_oyunum_.Form7.resources
+C:\Users\fet72\OneDrive\Desktop\oyunlarım\C#\ilk oyunum\ilk oyunum\obj\Debug\net10.0-windows\ilk_oyunum_.Properties.Resources.resources
